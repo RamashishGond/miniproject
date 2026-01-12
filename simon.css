@@ -1,0 +1,44 @@
+body{
+   margin:0;
+   padding: 0;
+}
+h1{
+    margin: auto;
+    text-align: center;
+}
+h2{
+    margin:auto;
+    text-align: center;
+}
+
+.btn{ 
+    margin:10px;
+    height: 150px;
+    width: 150px;
+    border: 10px solid black;
+    border-radius: 20px;
+
+}
+.maindiv{
+    display: flex;
+    justify-content: center;
+}
+
+.one{
+    background-color: rebeccapurple;
+}
+.two{
+    background-color:greenyellow;
+}
+.three{
+    background-color:sienna;
+}
+.four{
+    background-color: lightcoral;
+}
+.flash{
+    background-color: #ffffff;
+}
+.userflash{
+    background-color: #0bed0f;
+}
